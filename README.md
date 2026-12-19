@@ -1,0 +1,2 @@
+# gurtha
+identifys breakouts before.
